@@ -8,7 +8,11 @@ function syncMotion() {
   document.documentElement.dataset.decorativeMotion = stopped ? 'paused' : 'running';
   toggle.disabled = preference.matches;
   toggle.setAttribute('aria-pressed', String(stopped));
-  toggle.textContent = preference.matches ? 'ھەرىكەت ئازايتىلغان' : paused ? 'داۋاملاشتۇرۇش ▷' : 'توختىتىش Ⅱ';
+  toggle.querySelector('.motion-label').textContent = preference.matches ? 'ھەرىكەت ئازايتىلغان' : paused ? 'داۋاملاشتۇرۇش' : 'توختىتىش';
+  const icon = toggle.querySelector('.motion-icon');
+  icon.hidden = preference.matches;
+  icon.classList.toggle('ic-play', paused);
+  icon.classList.toggle('ic-pause', !paused);
   toggle.setAttribute('aria-label', preference.matches ? 'سىستېما ھەرىكەتنى ئازايتقان' : paused ? 'نەقىش ھەرىكىتىنى داۋاملاشتۇرۇش' : 'نەقىش ھەرىكىتىنى توختىتىش');
   if (stopped) { scene.style.removeProperty('--tilt-x'); scene.style.removeProperty('--tilt-y'); }
 }

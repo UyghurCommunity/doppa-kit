@@ -1,0 +1,13 @@
+/* Uyghur UI icons (assets/icons, MIT, UyghurCommunity), drawn as CSS masks so they
+   take the current text colour. No arrow, emoji or symbol characters in the UI. */
+.ic{display:inline-block;flex:none;width:1em;height:1em;vertical-align:-.15em;background-color:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+.ic-external-link{-webkit-mask-image:url(assets/icons/external-link.svg);mask-image:url(assets/icons/external-link.svg)}
+.ic-arrow-down{-webkit-mask-image:url(assets/icons/arrow-down.svg);mask-image:url(assets/icons/arrow-down.svg)}
+.ic-download{-webkit-mask-image:url(assets/icons/download.svg);mask-image:url(assets/icons/download.svg)}
+.ic-pause{-webkit-mask-image:url(assets/icons/pause.svg);mask-image:url(assets/icons/pause.svg)}
+.ic-play{-webkit-mask-image:url(assets/icons/play.svg);mask-image:url(assets/icons/play.svg)}
+/* External links get the icon from CSS, so text set later keeps it. */
+.ext::after{content:"";display:inline-block;width:.95em;height:.95em;vertical-align:-.12em;margin-inline-start:.4em;background-color:currentColor;-webkit-mask:url(assets/icons/external-link.svg) center/contain no-repeat;mask:url(assets/icons/external-link.svg) center/contain no-repeat}
+.brand-mark{width:1.1em;height:1.1em;vertical-align:-.28em}
+.motion-switch{display:inline-flex;align-items:center;gap:.45em}
+.motion-switch .ic[hidden]{display:none}
