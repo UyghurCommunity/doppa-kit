@@ -10,16 +10,11 @@ Interactive doppa-inspired embroidery for websites, plus deterministic SVG texti
 
 ## Try the source
 
-This repository contains the complete npm package source. Registry publication is a separate release step; use a local package until a version is published:
+Install it from npm:
 
 ```bash
-# From this repository
-npm pack
-# From your application directory
-npm install /path/to/doppa-kit/uyghurcommunity-doppa-0.1.0.tgz
+npm install @uyghurcommunity/doppa
 ```
-
-Once published, the package name is `@uyghurcommunity/doppa`.
 
 ```html
 <canvas id="doppa" style="width:100%;height:420px"></canvas>
