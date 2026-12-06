@@ -5,8 +5,8 @@
 .kit-hero .intro>p:not(.eyebrow){font-size:15px;line-height:2.15}
 .kit-hero .badge{display:block;margin-top:23px;font-size:10px}
 .hero-link{display:inline-flex;gap:20px;align-items:center;margin-top:17px;font-size:14px;color:#dec084;border-bottom:1px solid #dec08455;padding-block:7px}
-.hero-link:after{content:'↙';transition:transform .25s}
-.hero-link:hover:after{transform:translate(-4px,4px)}
+.hero-link:after{content:'';width:1em;height:1em;flex:none;background-color:currentColor;-webkit-mask:url(assets/icons/arrow-down.svg) center/contain no-repeat;mask:url(assets/icons/arrow-down.svg) center/contain no-repeat;transition:transform .25s}
+.hero-link:hover:after{transform:translateY(4px)}
 .weave-case{position:relative;min-width:0;border:1px solid #4e6657;border-radius:18px;background:radial-gradient(ellipse at 50% 40%,#31584955,transparent 70%),#10211c;isolation:isolate;overflow:hidden;--silk-glow:#e9e2bf}
 .weave-case:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#8da78e33 .7px,transparent .7px);background-size:18px 18px;pointer-events:none;z-index:-1}
 .weave-caption{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:17px 20px;color:#a6b89e;font:9px/1.5 ui-monospace,monospace;letter-spacing:.08em;direction:ltr}

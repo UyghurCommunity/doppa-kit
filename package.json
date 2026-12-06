@@ -1,6 +1,6 @@
 {
   "name": "@uyghurcommunity/doppa",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Interactive doppa-inspired Canvas embroidery and original SVG textile patterns.",
   "type": "module",
   "exports": {
@@ -19,6 +19,7 @@
   "files": [
     "src",
     "examples",
+    "CHANGELOG.md",
     "LICENSE",
     "README.md"
   ],

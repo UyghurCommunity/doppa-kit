@@ -8,7 +8,7 @@ Interactive doppa-inspired embroidery for websites, plus deterministic SVG texti
 
 تور بېتىڭىزگە ھەرىكەتچان دوپپا نەقىشى قوشۇڭ. سۆرەپ ئايلاندۇرۇش، ئۈچ رەڭ ئۇسلۇبى، ۋاقىتلىق توختىتىش ۋە SVG ھۆججىتى چىقىرىشنى قوللايدۇ. سىستېمىنىڭ ھەرىكەتنى ئازايتىش تەڭشىكىگە ئەمەل قىلىدۇ.
 
-## Try the source
+## Install
 
 Install it from npm:
 
@@ -25,6 +25,8 @@ npm install @uyghurcommunity/doppa
   // On unmount: artwork.destroy();
 </script>
 ```
+
+With a bundler, import from `@uyghurcommunity/doppa`. The plain HTML example above loads `./src/index.js` from a clone, because browsers need an import map for bare package names.
 
 Give the canvas explicit CSS width and height so retina backing dimensions do not change the layout. The canvas is keyboard-focusable: arrows rotate/tilt, Space pauses, Home resets. `destroy()` releases pointer capture, animation frames, event listeners and observers, restores attributes, and permits remounting.
 
